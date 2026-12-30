@@ -4,6 +4,10 @@
 
 The template works online (tested on Overleaf) and locally (tested with TeXMaker / TeXstudio).
 
+<p align="center">
+  <img src="img/cover_page_screenshot.png" alt="EMSI Marrakech LaTeX Cover Page" width="420"/>
+</p>
+
 ------
 
 :fr: **Template LaTeX pour les rapports de stage et PFE de l'EMSI** (Stages et Projets de Fin d'Études) — École Marocaine des Sciences de l'Ingénieur, Campus de Marrakech, Maroc.
