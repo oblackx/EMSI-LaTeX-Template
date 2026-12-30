@@ -1,0 +1,83 @@
+
+%========= File containing the main LaTeX document ========%
+%                                                          %
+% Copyright (C) 2026 Mohammed Amine Elbouhali (oblackx)    %
+% Rebranded for EMSI Marrakech with permission from        %
+% the original author (ISI-LaTeX-Template by Stoufa).      %
+% All Rights Reserved.                                     %
+%==========================================================%
+
+%\documentclass[pfe]{./tpl/emsipfe}
+\documentclass[]{./tpl/emsipfe}
+\graphicspath{{./img/}}
+
+%\usepackage{hyperref}
+
+\input{./tpl/new_commands}
+
+% Tip from the original template author
+% the command `\makeindex` is mandatory to create the index file main.idx
+% https://tex.stackexchange.com/questions/9913/input-index-file-not-found
+\makeindex
+
+\begin{document}
+    \input{global_config}
+    
+    \frontmatter
+        \input{tpl/cover_page}
+        \include{tpl/cover_page_black}
+        \input{tpl/signatures}
+        
+        \setcounter{page}{1}
+        \input{dedicaces}
+        \thispagestyle{frontmatter}
+        \input{remerciement}
+        \thispagestyle{frontmatter}
+        
+        \setcounter{secnumdepth}{3}
+        \setcounter{tocdepth}{2}
+        \dominitoc
+        \tableofcontents
+        \adjustmtc
+        \thispagestyle{frontmatter}
+        
+        \listoffigures
+        \thispagestyle{frontmatter}
+        \listoftables
+        \thispagestyle{frontmatter}
+        
+        \input{acronymes}
+        \thispagestyle{frontmatter}
+    
+    \mainmatter
+        \input{introduction}
+        \clearpage
+        
+        \input{chap_01}
+        \clearpage
+        
+        \input{chap_02}
+        \clearpage
+        
+        \input{chap_03}
+        \clearpage
+        
+        \input{chap_04}
+        \clearpage
+        
+        \input{conclusion}
+        \clearpage
+        
+        % Tip from the original template author
+		% the command `\nocite{*}` is mandatory to avoid the “no \citation commands” error
+        % https://tex.stackexchange.com/questions/18045/problem-with-compiling-bibtex-no-citation-commands-error
+        %\nocite{*}
+        \printbibliography[heading=bibintoc]
+        
+        \input{annexes}
+        \clearpage
+
+    \backmatter
+        \input{./tpl/resume}
+    
+\end{document}

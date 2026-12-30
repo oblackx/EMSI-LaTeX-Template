@@ -1,0 +1,36 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.idx
+*.ilg
+*.ind
+*.lot
+*.lof
+*.bcf
+*.run.xml
+*.fdb_latexmk
+*.fls
+*.pdf
+*.dvi
+*.ps
+*.eps
+*.thm
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
