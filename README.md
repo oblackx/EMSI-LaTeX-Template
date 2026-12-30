@@ -51,7 +51,7 @@ EMSI Marrakech LaTeX template for stage and PFE (Projet de Fin d'Études) report
 
 ## 🖼️ Images — files you need to drop in
 
-The `img/` folder already contains **placeholder** logos so the template compiles out of the box. Before using it for a real report, replace them with the official files:
+The official EMSI Marrakech logos are already included. Only replace the host company logo placeholders (`emsi_logo_entreprise.png` and `emsi_logo_entreprise_black.png`) with your company's logo:
 
 | File | What to put there |
 |---|---|
@@ -137,7 +137,8 @@ EMSI-LaTeX-Template/
     ├── emsi_logo.png
     ├── emsi_logo_black.png
     ├── emsi_logo_entreprise.png
-    └── emsi_logo_entreprise_black.png
+    ├── emsi_logo_entreprise_black.png
+    └── cover_page_screenshot.png
 ```
 
 ---
