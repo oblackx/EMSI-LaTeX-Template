@@ -3,8 +3,7 @@
 % Produced based on "mqthesis.cls" and the original PFE class v1 %
 %                                                          %
 % Copyright (C) 2026 Mohammed Amine Elbouhali (oblackx)    %
-% Rebranded for EMSI Marrakech with permission from        %
-% the original author (ISI-LaTeX-Template by Stoufa).      %
+% EMSI Marrakech LaTeX template (PFA / PFE reports)        %
 % All Rights Reserved.                                     %
 %==========================================================%
 
@@ -194,7 +193,7 @@
 \newcommand{\minitocsection}{\begingroup\renewcommand{\filterminitoc}[1]{}\minitoc\endgroup}
 
 %=============== Customizing Chapters Names ===============%
-%@author: Stoufa
+% Tip from the original PFE class author
 %Package pstcol Warning:
 %************************************
 %(pstcol) The package `pstcol' is obsolet!
@@ -335,7 +334,7 @@
 	\small\textLR{contact@emsi.ma} \footnotesize{\textAR{البريد الالكتروني : }}
 	~~~~~\footnotesize{\textLR{+212 5 XX XX XX XX}\textAR{الفاكس : }}
 	~~~~~\footnotesize{\textLR{+212 5 XX XX XX XX}\textAR{الهاتف : }}
-	~~~~~\footnotesize{\textAR{Marrakech }}\textLR{40000}\footnotesize{\textAR{, Maroc}}
+	~~~~~\footnotesize{\textAR{مراكش 40000، المغرب}}
     }
     \makebox[\textwidth][c]{
 	\small\textLR{Marrakech 40000, Maroc}

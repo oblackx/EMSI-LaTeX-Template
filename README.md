@@ -16,10 +16,9 @@ Le template fonctionne en ligne (testé sur Overleaf) et en local (testé avec T
 
 **Mohammed Amine Elbouhali** ([@oblackx](https://github.com/oblackx))
 
-This repository is a rebrand of [ISI-LaTeX-Template](https://github.com/stoufa/ISI-LaTeX-Template) by Stoufa, done **with the permission of the original author**.
-- All ISI / Tunisian branding was replaced with EMSI Marrakech branding.
-- Old author blocks, LinkedIn links and the Bitcoin donation request were removed.
-- Copyright now belongs to Mohammed Amine Elbouhali (oblackx).
+EMSI Marrakech LaTeX template for stage and PFE (Projet de Fin d'Études) reports.
+
+- Copyright belongs to Mohammed Amine Elbouhali (oblackx).
 
 ---
 
@@ -34,7 +33,7 @@ This repository is a rebrand of [ISI-LaTeX-Template](https://github.com/stoufa/I
 | `dedicaces.tex`, `remerciement.tex` | Dedication and acknowledgements |
 | `acronymes.tex` | List of abbreviations |
 | `annexes.tex` | Annexes examples |
-| `tpl/emsipfe.cls` | EMSI LaTeX class (renamed from `isipfe.cls`) |
+| `tpl/emsipfe.cls` | EMSI LaTeX class |
 | `tpl/cover_page.tex` | Main cover page |
 | `tpl/cover_page_black.tex` | Black cover page |
 | `tpl/signatures.tex` | Supervisors' signature page |
@@ -52,10 +51,10 @@ The `img/` folder already contains **placeholder** logos so the template compile
 
 | File | What to put there |
 |---|---|
-| `img/emsi_logo.png` | EMSI Marrakech official logo (color) — used on both covers |
-| `img/emsi_logo_black.png` | EMSI Marrakech logo (black / white version) — used on the black cover |
-| `img/emsi_logo_entreprise.png` | Host company logo (color) — appears on main cover and in `chap_01.tex` |
-| `img/emsi_logo_entreprise_black.png` | Host company logo (black / white version) — used on the black cover |
+| `img/emsi_logo.png` | Official EMSI Marrakech logo (color) — already provided, used on both covers |
+| `img/emsi_logo_black.png` | Official EMSI Marrakech logo (black / white version) — already provided, used on the black cover |
+| `img/emsi_logo_entreprise.png` | Host company logo (color) — to be replaced by the student |
+| `img/emsi_logo_entreprise_black.png` | Host company logo (black / white version) — to be replaced by the student |
 
 **Recommended size:** width ≈ 3–5 cm at 150–300 DPI, transparent background (PNG).
 
@@ -139,8 +138,8 @@ EMSI-LaTeX-Template/
 
 ---
 
-## 📄 License / credits
+## 📄 License
 
-Original template: [ISI-LaTeX-Template](https://github.com/stoufa/ISI-LaTeX-Template) by Stoufa (Med Hossam / Mustapha Sahli), used with permission for this EMSI rebrand.
+MIT License. Copyright (c) 2026 Mohammed Amine Elbouhali (@oblackx).
 
-Rebrand and maintenance: Mohammed Amine Elbouhali (@oblackx) — EMSI Marrakech.
+See `LICENSE` for details.
